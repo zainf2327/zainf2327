@@ -7,50 +7,49 @@
   <a href="https://github.com/zainf2327?tab=repositories"><img src="assets/link-repos.svg" alt="All repositories" width="138" height="40"></a>
 </p>
 
-I’m **Muhammad Zain**, a software engineer in Lahore. I build backend systems and AI tools. My favorite engineering question is **what should the model decide, and what should the code guarantee?**
+I build backend systems and AI tools in Lahore. **What should a model decide, and what should the code guarantee?** That question runs through my work, from generating documentation to handling appointment holds.
 
-Final-year CS student at **PUCIT** · **3.98/4.00** · Top of my batch · Graduating May 2027 (expected)
+**PUCIT** · Final-year CS · 3.98/4.00 · Top of my batch · Expected May 2027
 
 ## `$ cat DocSmith/README.md`
 
-How much of a codebase does a model need to see to explain it?
+My final-year project turns unfamiliar codebases into developer guides. Tree-sitter maps the repository so the model only sees selected snippets.
 
-For **DocSmith**, my final-year project, I use Tree-sitter to map Python, JavaScript and TypeScript repositories. The CLI selects relevant snippets for the model and turns them into developer guides.
+[![DocSmith maps source code and selects relevant snippets before generating a guide](DocSmith/flow.svg)](DocSmith/README.md)
 
-```text
-OpenHands  ·  1,212 modules
-140K tokens  ·  $0.06 model cost
-CodeWikiBench  ·  80%
-```
+In one OpenHands run, DocSmith documented **1,212 modules** for **$0.06 in model charges**. [Read the design, benchmark results and limitations →](DocSmith/README.md)
 
-In a separate offline test on **Requests**, DocSmith generated four documentation formats in **18.4 seconds** and covered every public API in the test.
+## `$ history`
 
-## `$ jobs`
+**[LabLink AI](https://github.com/zainf2327/LabLink-AI) · Software Engineering Intern, Metadots · Jul–Sep 2026**  
+I built 120+ REST endpoints for a diagnostic lab platform. Patients can retrieve reports in chat. A 15-minute hold gives them time to pay without losing their appointment slot.
 
-**[LabLink AI](https://github.com/zainf2327/LabLink-AI) · Software Engineering Intern at Metadots · Jul–Sep 2026**
-
-I built a diagnostic lab platform with 120+ REST endpoints and a four-tool assistant that helps patients find reports and check appointments. To reduce double bookings, I held each slot for 15 minutes during checkout. Stripe webhooks automatically canceled refunded bookings.
-
-**Freelance Software Engineer · Since 2023**
-
-I design PostgreSQL schemas and REST APIs, connect React apps to FastAPI services, and deploy the finished applications.
+**Freelance software engineer · Since 2023**  
+I design PostgreSQL schemas and APIs, connect React apps to FastAPI services and deploy the finished applications.
 
 ## `$ ls ~/projects`
 
-[**Google Classroom MCP**](https://github.com/zainf2327/mcp-classroom) · [PyPI](https://pypi.org/project/mcp-classroom/)  
-Teachers can post assignments and announcements from chat. The server exposes 11 tools and 5 resources through FastMCP.
+| Project | One engineering detail |
+| --- | --- |
+| [Classroom MCP](https://github.com/zainf2327/mcp-classroom) · [PyPI](https://pypi.org/project/mcp-classroom/) | Exposes coursework through both tools and resources. |
+| [LumenStay](https://github.com/zainf2327/LumenStay) | Rechecks room inventory before assigning a room. |
+| [FinFlow AI](https://github.com/zainf2327/FinFlow-AI) · [Video](https://www.youtube.com/watch?v=sXUrYQABbJI) | Lets users correct receipt data before saving it. |
+| [Smart Research Assistant](https://github.com/zainf2327/Smart-Research-Assistant) · [Recording](https://github.com/zainf2327/Smart-Research-Assistant/blob/main/assets/demo.gif) | Runs a single agent against a configurable model endpoint. |
 
-[**LumenStay**](https://github.com/zainf2327/LumenStay) · `TypeScript` `React` `WebSockets`  
-Housekeeping marks a room clean. A supervisor approves it or sends it back. Staff dashboards update as the room changes hands.
+## `$ cat stack.json`
 
-**Echoes of the Missing** · `C#` `Unity`  
-I’m building a survival horror game where an enemy can imitate a familiar voice. In Blackwood Village, following a call for help can lead you into a trap.
+```json
+{
+  "languages": ["Python", "TypeScript", "SQL", "C++"],
+  "backend": ["FastAPI", "Node.js", "PostgreSQL"],
+  "agents": ["LangGraph", "MCP", "OpenAI Agents SDK"],
+  "delivery": ["React", "Supabase", "AWS"]
+}
+```
 
 ## `$ cd LeadForge-AI`
 
-[**LeadForge AI**](https://github.com/zainf2327/LeadForge-AI) matches a prospect’s problem to a relevant case study before drafting an email. Follow-ups stop when the prospect replies or an email bounces.
-
-The model decides how to phrase the email. The LangGraph workflow decides **when it can start writing**.
+[LeadForge AI](https://github.com/zainf2327/LeadForge-AI) drafts outreach from campaign case studies. The model chooses the wording. The graph determines when drafting can start.
 
 ```python
 workflow.add_edge("pain_point", "rag")
@@ -58,15 +57,22 @@ workflow.add_edge("rag", "outreach")
 workflow.add_edge("outreach", "db_sync")
 ```
 
-[Inspect graph.py](https://github.com/zainf2327/LeadForge-AI/blob/main/backend/agents/graph.py#L26-L31) · [Trace progress events](https://github.com/zainf2327/LeadForge-AI/blob/main/backend/agents/graph.py#L72-L84)
+[Inspect the graph](https://github.com/zainf2327/LeadForge-AI/blob/main/backend/agents/graph.py#L26-L31) · [Read the retrieval and drafting code](https://github.com/zainf2327/LeadForge-AI/blob/main/backend/agents/nodes.py)
 
 <details>
-<summary><strong>What if retrieval comes back empty?</strong></summary>
+<summary><strong>What if the search finds no case study?</strong></summary>
 
-The graph guarantees that retrieval runs before drafting. It can’t guarantee the search found useful evidence. I’d test that boundary by passing an empty result into the drafting step and checking for unsupported product claims.
+The graph guarantees that retrieval runs first. It can still pass a no-match result to the drafting step. I’d test that path with an empty library and check whether the draft invents a customer outcome.
 
 </details>
 
-## `$ cat contact.txt`
+<details>
+<summary><strong>Outside the backend · Echoes of the Missing</strong></summary>
 
-I’m open to **software engineering roles** in backend development, AI agents and developer tools. [Email me](mailto:zainchoudery786@gmail.com) or [connect on LinkedIn](https://linkedin.com/in/zainf2327).
+I’m building a survival horror game in Unity and C#. In Blackwood Village, an enemy can imitate a familiar voice. The player has to decide whether to follow it.
+
+</details>
+
+## `$ connect`
+
+I’m open to **backend, AI and developer tooling roles**. [Email me](mailto:zainchoudery786@gmail.com) · [LinkedIn](https://linkedin.com/in/zainf2327) · [Portfolio](https://zainch.me)
