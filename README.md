@@ -1,6 +1,11 @@
 ![Muhammad Zain — Software Engineer building AI agents and backend systems](assets/terminal.svg)
 
-[Portfolio](https://zainch.me) · [LinkedIn](https://linkedin.com/in/zainf2327) · [Email](mailto:zainchoudery786@gmail.com) · [All repositories](https://github.com/zainf2327?tab=repositories)
+<p align="center">
+  <a href="https://zainch.me"><img src="assets/link-portfolio.svg" alt="Portfolio" width="138" height="40"></a>
+  <a href="https://linkedin.com/in/zainf2327"><img src="assets/link-linkedin.svg" alt="LinkedIn" width="138" height="40"></a>
+  <a href="mailto:zainchoudery786@gmail.com"><img src="assets/link-email.svg" alt="Email" width="138" height="40"></a>
+  <a href="https://github.com/zainf2327?tab=repositories"><img src="assets/link-repos.svg" alt="All repositories" width="138" height="40"></a>
+</p>
 
 I’m **Muhammad Zain**, a software engineer in Lahore. I build backend systems and AI tools. My favorite engineering question is **what should the model decide, and what should the code guarantee?**
 
