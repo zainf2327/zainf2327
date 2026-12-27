@@ -1,139 +1,67 @@
-<div align="center">
+![Muhammad Zain — Software Engineer building AI agents and backend systems](assets/terminal.svg)
 
-# Hey, I'm Muhammad Zain 👋
-### Software Engineer · AI Agents · Automation · Full-Stack
+[Portfolio](https://zainch.me) · [LinkedIn](https://linkedin.com/in/zainf2327) · [Email](mailto:zainchoudery786@gmail.com) · [All repositories](https://github.com/zainf2327?tab=repositories)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Building+systems+that+think+and+act+autonomously.;LLM+tool-calling+loops+%7C+Multi-agent+orchestration;FastAPI+%7C+Supabase+%7C+MCP+%7C+LangGraph;From+prototype+to+production+%E2%80%94+end+to+end.)](https://git.io/typing-svg)
+I’m **Muhammad Zain**, a software engineer in Lahore. I build backend systems and AI tools. My favorite engineering question is **what should the model decide, and what should the code guarantee?**
 
-[![Website](https://img.shields.io/badge/Website-zainch.me-0A2342?style=flat-square&logo=google-chrome&logoColor=white)](https://zainch.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-zainf2327-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/zainf2327)
-[![Email](https://img.shields.io/badge/Email-zainchoudery786@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:zainchoudery786@gmail.com)
+Final-year CS student at **PUCIT** · **3.98/4.00** · Top of my batch · Graduating May 2027 (expected)
 
-</div>
+## `$ cat DocSmith/README.md`
 
----
+How much of a codebase does a model need to see to explain it?
 
-## ⚡ What I Build
+For **DocSmith**, my final-year project, I use Tree-sitter to map Python, JavaScript and TypeScript repositories. The CLI selects relevant snippets for the model and turns them into developer guides.
 
-I don't just integrate AI into products — I engineer the infrastructure that makes AI **reliable, autonomous, and production-ready**.
-
-My focus is the intersection of **agentic systems and real software engineering**:
-
-- 🤖 **AI Agents** — LLM tool-calling loops, multi-agent orchestrations, stateful pipelines
-- 🔌 **MCP Servers** — exposing real-world APIs as callable tools for AI agents
-- ⚙️ **Workflow Automation** — replacing manual processes with intelligent, self-running systems
-- 🏗️ **Backend Infrastructure** — FastAPI services, PostgreSQL schemas, Supabase Edge Functions
-- 📱 **Full-Stack Delivery** — React frontends, Android apps, deployed end-to-end
-
-> Shipped **10+ production systems** for international clients. Cut manual overhead by up to **80%**.
-
----
-
-## 🚀 Featured Projects
-
-| Project | What It Does | Stack | Links |
-|---|---|---|---|
-| 🧠 **Google Classroom MCP** | MCP server exposing 15+ Classroom API endpoints as AI-agent tools — autonomous grading, analytics, announcements | Python · FastAPI · MCP · OAuth2 | [![GitHub](https://img.shields.io/badge/-GitHub-black?style=flat-square&logo=github)](https://github.com/zainf2327/mcp-classroom) [![PyPI](https://img.shields.io/badge/-PyPI-blue?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/mcp-classroom/) |
-| 💸 **FinFlow AI** | GPT-4o Vision receipt scanner with 98% extraction accuracy + real-time fraud detection under 100ms | React · FastAPI · GPT-4o · Supabase | [![Demo](https://img.shields.io/badge/-Live-green?style=flat-square&logo=vercel)](https://finflow.zainch.me) [![GitHub](https://img.shields.io/badge/-GitHub-black?style=flat-square&logo=github)](https://github.com/zainf2327/FinFlow-AI) |
-| 🏃 **FitTrack AI** | Android NLP agent that logs meals via natural language, auto-adjusts macros, and sends nightly progress emails | Kotlin · FastAPI · NLP · Brevo | [![GitHub](https://img.shields.io/badge/-GitHub-black?style=flat-square&logo=github)](https://github.com/zainf2327/FitTrack-AI) [![APK](https://img.shields.io/badge/-APK-orange?style=flat-square&logo=android)](https://github.com/zainf2327/FitTrack-AI/releases/latest) |
-| 🌫️ **AirSense Pakistan** | LightGBM model predicting PM2.5/PM10 across 10 Pakistani cities at 92% accuracy — findings published as a research paper | Python · LightGBM · SHAP · Pandas | [![GitHub](https://img.shields.io/badge/-GitHub-black?style=flat-square&logo=github)](https://github.com/zainf2327/ML-Project_Air-Quality-Analysis-Across-Cities-Of-Pakistan) [![Paper](https://img.shields.io/badge/-Paper-red?style=flat-square&logo=read-the-docs)](https://github.com/zainf2327/ML-Project_Air-Quality-Analysis-Across-Cities-Of-Pakistan/blob/main/Phase%206%20-%20PM2.5_Research_Paper.pdf) |
-
----
-
-## 🧠 How I Think About Agentic AI
-
-```
-User Intent
-     ↓
-LLM with Tools (tool-calling loop)
-     ↓
-   ┌─────────────────────────────┐
-   │  Tool 1: API / DB query     │
-   │  Tool 2: External service   │
-   │  Tool 3: Computation        │
-   └─────────────────────────────┘
-     ↓
-Structured Output / Action
-     ↓
-Real-world effect — no human in the loop
+```text
+OpenHands  ·  1,212 modules
+140K tokens  ·  $0.06 model cost
+CodeWikiBench  ·  80%
 ```
 
-> The goal is always the same: **eliminate the human from repetitive decision loops** while keeping them in control of outcomes.
+In a separate offline test on **Requests**, DocSmith generated four documentation formats in **18.4 seconds** and covered every public API in the test.
 
----
+## `$ jobs`
 
-## 🛠️ Tech Stack
+**[LabLink AI](https://github.com/zainf2327/LabLink-AI) · Software Engineering Intern at Metadots · Jul–Sep 2026**
 
-<div align="center">
+I built a diagnostic lab platform with 120+ REST endpoints and a four-tool assistant that helps patients find reports and check appointments. To reduce double bookings, I held each slot for 15 minutes during checkout. Stripe webhooks automatically canceled refunded bookings.
 
-**AI & Agents**
+**Freelance Software Engineer · Since 2023**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-0A2342?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![OpenAI](https://img.shields.io/badge/GPT--4o-412991?style=flat-square&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_API-D97706?style=flat-square)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-Protocol-0A2342?style=flat-square)
+I design PostgreSQL schemas and REST APIs, connect React apps to FastAPI services, and deploy the finished applications.
 
-**Backend & Databases**
+## `$ ls ~/projects`
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+[**Google Classroom MCP**](https://github.com/zainf2327/mcp-classroom) · [PyPI](https://pypi.org/project/mcp-classroom/)  
+Teachers can post assignments and announcements from chat. The server exposes 11 tools and 5 resources through FastMCP.
 
-**Frontend & Mobile**
+[**LumenStay**](https://github.com/zainf2327/LumenStay) · `TypeScript` `React` `WebSockets`  
+Housekeeping marks a room clean. A supervisor approves it or sends it back. Staff dashboards update as the room changes hands.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+**Echoes of the Missing** · `C#` `Unity`  
+I’m building a survival horror game where an enemy can imitate a familiar voice. In Blackwood Village, following a call for help can lead you into a trap.
 
-**DevOps & Tools**
+## `$ cd LeadForge-AI`
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+[**LeadForge AI**](https://github.com/zainf2327/LeadForge-AI) matches a prospect’s problem to a relevant case study before drafting an email. Follow-ups stop when the prospect replies or an email bounces.
 
-**ML & Data**
+The model decides how to phrase the email. The LangGraph workflow decides **when it can start writing**.
 
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat-square)
-![LightGBM](https://img.shields.io/badge/LightGBM-2E8B57?style=flat-square)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+```python
+workflow.add_edge("pain_point", "rag")
+workflow.add_edge("rag", "outreach")
+workflow.add_edge("outreach", "db_sync")
+```
 
-</div>
+[Inspect graph.py](https://github.com/zainf2327/LeadForge-AI/blob/main/backend/agents/graph.py#L26-L31) · [Trace progress events](https://github.com/zainf2327/LeadForge-AI/blob/main/backend/agents/graph.py#L72-L84)
 
----
+<details>
+<summary><strong>What if retrieval comes back empty?</strong></summary>
 
----
+The graph guarantees that retrieval runs before drafting. It can’t guarantee the search found useful evidence. I’d test that boundary by passing an empty result into the drafting step and checking for unsupported product claims.
 
-## 📌 Currently
+</details>
 
-- 🎓 Final year B.S. Computer Science @ **PUCIT** — GPA 4.00/4.00
-- 🔭 Building production-grade agentic systems and MCP tooling
-- 📦 Maintaining **mcp-classroom** on PyPI
-- 🌐 Shipping my [portfolio](https://zainch.me) with an AI virtual assistant built on Groq + Supabase Edge Functions
-- 📖 Following the **Hugging Face Agentic AI** course and PIAIC curriculum
+## `$ cat contact.txt`
 
----
-
-## 💬 Let's Connect
-
-If you're building something in the agentic AI space, working on automation infrastructure, or just want to talk shop — reach out.
-
-<div align="center">
-
-[![Website](https://img.shields.io/badge/zainch.me-Visit%20Website-0A2342?style=for-the-badge&logo=google-chrome&logoColor=white)](https://zainch.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/zainf2327)
-[![Email](https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zainchoudery786@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-<sub>Built with intention. Deployed with purpose. Automated where possible.</sub>
-</div>
+I’m open to **software engineering roles** in backend development, AI agents and developer tools. [Email me](mailto:zainchoudery786@gmail.com) or [connect on LinkedIn](https://linkedin.com/in/zainf2327).
